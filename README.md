@@ -2,7 +2,7 @@
 
 A dark, editorial, scroll-driven portfolio for **Aneesh Rawat**, video editor and visual storyteller. Plain HTML, CSS and JavaScript with **no dependencies and no build step**.
 
-**Live site:** https://aneeshewastaken.github.io/Portfolio/
+**Live site:** https://aneeshwastaken.github.io/Portfolio/
 
 ```
 index.html              the page (loader, hero, ticker, about, work, services, process, contact, footer, video dialog)
@@ -129,7 +129,7 @@ The email, Discord (one-click copy) and WhatsApp buttons next to the form stay a
 The site is served by **GitHub Pages** from the `main` branch of `AneeshWasTaken/Portfolio`:
 
 - Repository: https://github.com/AneeshWasTaken/Portfolio
-- Address: https://aneeshewastaken.github.io/Portfolio/
+- Address: https://aneeshwastaken.github.io/Portfolio/
 
 All links and assets are relative, so it also works at a root domain later. If you move it to a custom domain, update the absolute URLs in `index.html` (`og:url`, `og:image`, `twitter:image`, `canonical`), `robots.txt` and `sitemap.xml`. The helper `npm run set-domain https://your-domain.com` fills in root domains, but not project sub-paths like `/Portfolio/`.
 

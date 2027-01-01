@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aneeshewastaken.github.io/Portfolio/sitemap.xml
+Sitemap: https://aneeshwastaken.github.io/Portfolio/sitemap.xml
