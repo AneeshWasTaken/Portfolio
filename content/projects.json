@@ -1,84 +1,46 @@
 {
-  "_help": "Edit this file to manage your portfolio. See README.md. Newest projects go at the TOP of the list. Delete a project by removing its whole { ... } block. Set \"placeholder\": false (or delete that line) on real projects.",
+  "_help": "Edit this file to manage your portfolio. See README.md. Newest projects go at the TOP of the list. Delete a project by removing its whole { ... } block. Categories only show in the filter bar when they have at least one real project.",
   "categories": [
-    { "id": "reels", "label": "Reels & Shorts" },
-    { "id": "cinematic", "label": "Cinematic Edits" },
-    { "id": "gaming", "label": "Gaming Edits" },
-    { "id": "motion", "label": "Motion Graphics" },
-    { "id": "other", "label": "Other Projects" }
+    { "id": "food", "label": "Food & Wellness" },
+    { "id": "festive", "label": "Festive" },
+    { "id": "story", "label": "Story Edits" }
   ],
   "projects": [
     {
-      "id": "Reels & Shorts",
+      "id": "deep-dan-part-2",
       "placeholder": false,
-      "title": "Sample Reel Edit",
-      "category": "reels",
-      "description": "Fast cuts, clean captions and sound design",
+      "title": "Deep Dan Part 2",
+      "category": "food",
+      "description": "Gud, in focus. A warm talking-head short cut for rhythm — clean captions, illustrated overlays and a pace that holds attention.",
       "software": ["CapCut Mobile"],
       "aspect": "9:16",
-      "thumbnail": "",
+      "thumbnail": "assets/thumbs/deep-dan-part-2.jpg",
       "preview": "",
       "video": "https://youtube.com/shorts/xUmGsNq0gTE"
     },
     {
-      "id": "Reels & Shorts",
+      "id": "durga-navmi",
       "placeholder": false,
-      "title": "Sample Reel Edit",
-      "category": "reels",
-      "description": "Fast cuts, clean captions and sound design.",
+      "title": "Durga Navmi",
+      "category": "festive",
+      "description": "A festive story told in seconds — bold captions, illustrative cutaways and beat-matched transitions.",
       "software": ["DaVinci Resolve"],
       "aspect": "9:16",
-      "thumbnail": "",
+      "thumbnail": "assets/thumbs/durga-navmi.jpg",
       "preview": "",
       "video": "https://youtube.com/shorts/LpwKaljkPNI"
     },
     {
-      "id": "Reels & Shorts",
-      "placeholder": true,
-      "title": "Sample Reel Edit",
-      "category": "reels",
-      "description": "Fast cuts, clean captions and sound design.",
+      "id": "kitchen-part-1",
+      "placeholder": false,
+      "title": "Kitchen Part 1",
+      "category": "story",
+      "description": "A slow-burn kitchen moment cut for suspense — styled typography, tight pacing and a dramatic sound bed.",
       "software": ["Premiere Pro"],
       "aspect": "9:16",
-      "thumbnail": "",
+      "thumbnail": "assets/thumbs/kitchen-part-1.jpg",
       "preview": "",
-      "video": "https://youtube.com/shorts/-0U1f9tpvcA?feature=share"
-    },
-    {
-      "id": "placeholder-motion",
-      "placeholder": true,
-      "title": "Sample Motion Graphics",
-      "category": "motion",
-      "description": "Placeholder card. Replace it with animated text, typography or effects work.",
-      "software": [],
-      "aspect": "16:9",
-      "thumbnail": "",
-      "preview": "",
-      "video": ""
-    },
-    {
-      "id": "placeholder-short",
-      "placeholder": true,
-      "title": "Sample Short-Form Edit",
-      "category": "reels",
-      "description": "Placeholder card. Add as many projects as you like; the grid adjusts automatically.",
-      "software": [],
-      "aspect": "9:16",
-      "thumbnail": "",
-      "preview": "",
-      "video": ""
-    },
-    {
-      "id": "placeholder-other",
-      "placeholder": true,
-      "title": "Sample Other Project",
-      "category": "other",
-      "description": "Placeholder card. Use this category for anything that does not fit the others.",
-      "software": [],
-      "aspect": "16:9",
-      "thumbnail": "",
-      "preview": "",
-      "video": ""
+      "video": "https://youtube.com/shorts/-0U1f9tpvcA"
     }
   ]
 }
